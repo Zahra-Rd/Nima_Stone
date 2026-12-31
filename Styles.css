@@ -82,9 +82,10 @@ CSS code for your carousel
 * {box-sizing:border-box}
 /* Slideshow container */
 .slideshow-container {
-max-width: 400px;
+max-width: 800px;
 position: relative;
-margin: auto;
+margin: 40px auto;
+text-align: center;
 }
 /* Hide the images by default */
 .mySlides {
@@ -155,4 +156,135 @@ animation-duration: 1.5s;
 @keyframes fade {
 from {opacity: .4}
 to {opacity: 1}
+}
+.cart {
+    max-width: 600px;
+    margin: 0 auto;
+}
+.item {
+    display: grid;
+    grid-template-columns: 150px 1fr 80px 100px;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.item button {
+background-color: #5C4033;
+color: white;
+border: none;
+padding: 5px 10px;
+cursor: pointer;
+position: static;
+}
+.item button:hover {
+    background-color: #3E2A21;
+}
+.map {
+    height: 100%;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+.item img {
+    width: 150px;
+    height: auto;
+}
+/* New Product Carousel */
+
+.slideshow-container {
+    max-width: 1100px;
+    width: 95%;
+    height: clamp(240px, 45vw, 500px);
+    margin: 50px auto;
+    position: relative;
+    overflow: hidden;
+}
+
+.slideshow-container .mySlides {
+    position: absolute;
+    width: 64%;
+    top: 50%;
+    transition: all 0.5s ease;
+}
+
+.mySlides img {
+    width: 100% !important;
+    height: auto;
+    border-radius: 12px;
+    display: block;
+}
+
+.center-slide {
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    opacity: 1;
+}
+
+.left-slide {
+    left: -25%;
+    transform: translateY(-50%) scale(0.85);
+    z-index: 1;
+    opacity: 0.5;
+}
+
+.right-slide {
+    left: 61%;
+    transform: translateY(-50%) scale(0.85);
+    z-index: 1;
+    opacity: 0.5;
+}
+
+.slideshow-container .text {
+    position: static;
+    font-size: 20px;
+    font-weight: bold;
+    color: #5C4033;
+    text-align: center;
+}
+
+.left-slide .text,
+.right-slide .text,
+.left-slide .numbertext,
+.right-slide .numbertext {
+    display: none;
+}
+.slideshow-container .prev,
+.slideshow-container .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-top: 0;
+    width: 45px;
+    height: 45px;
+    padding: 0;
+    border-radius: 50%;
+    background-color: #5C4033;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    z-index: 10;
+}
+
+.slideshow-container .prev {
+    left: 10px;
+}
+
+.slideshow-container .next {
+    right: 10px;
+}
+.slideshow-container .numbertext {
+    display: none;
+}
+.myimage {
+    transition: transform 0.3s ease;
+    width: 200px;
+    margin: 0;
+}
+.myimage:hover {
+    transform: scale(1.2);
 }

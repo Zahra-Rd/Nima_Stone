@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nima Stone</title>
+<link href="styles.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+<div class="image-container">
+<img src="images/banner.jpg" alt="Nima Stone banner">
+</div>
+<div class="navbar">
+<a href="index.html" class="navbar">Home</a>
+<a href="about.html" class="navbar">About Us</a>
+<a href="Contact.html" class="navbar">Contact Us</a>
+<a href="Product.html" class="navbar">Products</a>
+<a href="shoppingcart.html" class="navbar">Shopping Cart</a>
+</div>
+
+<div class="cart">
+    <h1>Shopping Cart</h1>
+    <div class="item">
+    <img src="images/abbasabad.jpg" alt="Abbas Abad Travertine">
+    <span>Abbas Abad Travertine</span>
+    <span>£85.00</span>
+    <button id="addToCartBtn" onclick="addToCart(85)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="images/atashkouh.jpg" alt="Atashkouh Travertine">
+    <span>Atashkouh Travertine</span>
+    <span>£90.00</span>
+    <button id="addToCartBtn" onclick="addToCart(90)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="images/hajiabad.jpg" alt="Hajiabad Travertine">
+    <span>Hajiabad Travertine</span>
+    <span>£65.00</span>
+    <button id="addToCartBtn" onclick="addToCart(65)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="images/darehbokhari.jpg" alt="Dareh Bokhari Travertine">
+    <span>Dareh Bokhari Travertine</span>
+    <span>£80.00</span>
+    <button id="addToCartBtn" onclick="addToCart(80)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="images/dehbid.jpg" alt="Dehbid Marble">
+    <span>Dehbid Marble</span>
+    <span>£95.00</span>
+    <button id="addToCartBtn" onclick="addToCart(95)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="images/lashtar.jpg" alt="Lashtar Marble">
+    <span>Lashtar Marble</span>
+    <span>£75.00</span>
+    <button id="addToCartBtn" onclick="addToCart(75)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="images/najafabad.jpg" alt="Najafabad Black Marble">
+    <span>Najafabad Black Marble</span>
+    <span>£70.00</span>
+    <button id="addToCartBtn" onclick="addToCart(70)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="images/persiansilk.jpg" alt="Persian Silk Marble">
+    <span>Persian Silk Marble</span>
+    <span>£110.00</span>
+    <button id="addToCartBtn" onclick="addToCart(110)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="images/azna.jpg" alt="Azna Crystal Marble">
+    <span>Azna Crystal Marble</span>
+    <span>£95.00</span>
+    <button id="addToCartBtn" onclick="addToCart(95)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="images/aligoudarz.jpg" alt="Aligoudarz Crystal Marble">
+    <span>Aligoudarz Crystal Marble</span>
+    <span>£85.00</span>
+    <button id="addToCartBtn" onclick="addToCart(85)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="images/natanz.jpg" alt="Natanz Black Granite">
+    <span>Natanz Black Granite</span>
+    <span>£80.00</span>
+    <button id="addToCartBtn" onclick="addToCart(80)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="images/nehbandan.jpg" alt="Nehbandan Granite">
+    <span>Nehbandan Granite</span>
+    <span>£60.00</span>
+    <button id="addToCartBtn" onclick="addToCart(60)">Add to Cart</button>
+</div>
+
+  <div class="item">
+        <img src="images/greenonyx.jpg" alt="Green Onyx">
+        <span>Green Onyx</span>
+        <span>£100.00</span>
+        <button id="addToCartBtn" onclick="addToCart(100)">Add to Cart</button>
+    </div>
+    <div class="item">
+        <img src="images/whiteonyx.jpg" alt="White Onyx">
+        <span>White Onyx</span>
+        <span>£120.00</span>
+        <button id="addToCartBtn" onclick="addToCart(120)">Add to Cart</button>
+    </div>
+
+<div class="item">
+    <img src="images/sculpture.jpg" alt="Stone Sculpture">
+    <span>Stone Sculpture</span>
+    <span>£250.00</span>
+    <button id="addToCartBtn" onclick="addToCart(250)">Add to Cart</button>
+</div>
+
+<div class="item">
+    <img src="images/fountain.jpg" alt="Stone Fountain">
+    <span>Stone Fountain</span>
+    <span>£450.00</span>
+    <button id="addToCartBtn" onclick="addToCart(450)">Add to Cart</button>
+</div>
+<div class="total">
+    Total: £<span id="total">0.00</span>
+</div>
+</div>
+<script>
+    let total = 0;
+
+    function addToCart(price) {
+        total += price;
+        document.getElementById('total').innerText = total.toFixed(2);
+    }
+</script>
+<audio id="cartSound" src="audio/old-radio-button-click.mp3" preload="auto"></audio>
+<script>
+    document.getElementById('addToCartBtn').addEventListener('click', function() {
+        var sound = document.getElementById('cartSound');
+        sound.play();
+    });
+</script>
+</body>
+</html>
