@@ -288,20 +288,141 @@ html, body {
 .myimage:hover {
     transform: scale(1.2);
 }
-@media screen and (max-width: 768px) {
-    div.navbar {
+nav.navbar {
+    padding: 1.5rem 2rem;
+    background-color: #5C4033;
+    color: #fff;
+}
+.checkbtn {
+    font-size: 1.5rem;
+    color: white;
+    cursor: pointer;
+}
+.nav-mobile {
+    display: none;
+}
+#check:checked ~ .nav-mobile {
+    display: block;
+}
+.nav-mobile {
+    position: absolute;
+    top: 4.5rem;
+    left: 0;
+    background: #5C4033;
+    z-index: 1;
+    width: 200px;
+}
+.nav-mobile a {
+    color: #fff;
+    padding: 1rem 1.5rem;
+    display: block;
+}
+@media only screen and (max-width: 992px) {
+    .checkbtn {
+        display: block;
+        font-size: 5rem;
+        position: absolute;
+        top: 30px;
+        left: 40px;
+    }
+    .nav-mobile {
+        top: 160px;
         width: 100%;
+    }
+    .nav-mobile a {
+        font-size: 2rem;
+        padding: 2rem 3rem;
+    }
+}
+#check {
+    display: none;
+}
+@media only screen and (min-width: 993px) {
+    nav.navbar {
+        background-color: transparent;
+        padding: 0;
         height: auto;
+    }
+    .checkbtn {
+        display: none;
+    }
+    nav.navbar .nav-mobile {
         display: flex;
-        flex-wrap: wrap;
+        position: static;
+        width: 100%;
+        background: transparent;
         justify-content: center;
         gap: 5px;
     }
-    .navbar a {
-        width: auto;
+    nav.navbar .nav-mobile a {
+        width: 18%;
         height: auto;
-        font-size: 14px;
-        padding: 10px;
+        padding: 12px 5px;
+        font-size: 24px;
         margin: 0;
+        background-color: #5C4033;
+        color: white;
+    }
+}
+@media only screen and (max-width: 992px) {
+    nav.navbar {
+        width: 100%;
+        height: auto;
+        padding: 10px 0;
+        position: relative;
+    }
+    .checkbtn {
+        position: static;
+        display: block;
+        float: none;
+        margin: 0 20px;
+        color: white;
+        line-height: 40px;
+        text-align: left;
+    }
+    nav.navbar .nav-mobile {
+        position: static;
+        width: 100%;
+    }
+    nav.navbar .nav-mobile a {
+        display: block;
+        width: 100%;
+        height: auto;
+        padding: 12px 0;
+        margin: 0;
+        font-size: 18px;
+        text-align: center;
+        box-sizing: border-box;
+    }
+}
+@media only screen and (max-width: 992px) {
+    .form-container {
+        width: 90%;
+        box-sizing: border-box;
+        margin: 25px auto;
+    }
+    .form-container input,
+    .form-container textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+/* Shopping Cart - Mobile */
+@media only screen and (max-width: 600px) {
+    .item {
+        grid-template-columns: 80px minmax(0, 1fr) 60px 85px;
+        gap: 5px;
+        padding: 5px;
+        font-size: 13px;
+    }   
+    .item img {
+        width: 100%;
+        height: auto;
+    }
+    .item button {
+        width: 100%;
+        font-size: 12px;
+        padding: 8px 4px;
+        box-sizing: border-box;
     }
 }
